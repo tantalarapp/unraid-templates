@@ -1,0 +1,40 @@
+<Container version="2">
+  <Name>tantalar</Name>
+  <Repository>ghcr.io/tantalarapp/tantalar:latest</Repository>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/tantalarapp/tantalar/discussions</Support>
+  <Project>https://tantalar.app</Project>
+  <Overview>Tantalar — Search. Manage. Play.
+
+Tantalar is a complete, self-hosted media platform that brings discovery, downloads, library management and streaming together in a single Docker container.
+
+With native Usenet and BitTorrent support, there's no need to install or maintain a collection of separate applications.
+
+Built around a modular plugin architecture, Tantalar lets you customise your setup, extend functionality and develop your own integrations.
+
+Designed for efficient resource usage, Tantalar supports direct playback, hardware-accelerated transcoding and intelligent library management.
+
+Free, open source and currently in alpha.</Overview>
+  <Category>MediaServer:Video Downloaders:</Category>
+  <Icon>https://raw.githubusercontent.com/tantalarapp/tantalar/main/packaging/desktop/icons/icon.png</Icon>
+  <WebUI>http://[IP]:[PORT:8790]</WebUI>
+  <ReadMe>https://github.com/tantalarapp/tantalar/blob/main/docs/guides/unraid.md</ReadMe>
+  <Requires>Create a folder on a mounted pool for the database. Keep the web port on a trusted network.</Requires>
+  <ExtraSearchTerms>media library streaming usenet nzb bittorrent</ExtraSearchTerms>
+  <Beta>true</Beta>
+  <License>MIT</License>
+  <Screenshot>https://raw.githubusercontent.com/tantalarapp/tantalar/main/docs/images/home.webp</Screenshot>
+  <Config Name="Web interface" Target="8790" Default="8790" Mode="tcp" Description="Create your administrator account before you allow remote access." Type="Port" Display="always" Required="true" Mask="false" />
+  <Config Name="Database" Target="/sqlite" Default="" Mode="rw" Description="Select an existing pool folder such as /mnt/cache/appdata/tantalar/db. Never use /mnt/user here." Type="Path" Display="always" Required="true" Mask="false" />
+  <Config Name="Media and downloads" Target="/media" Default="/mnt/user/data" Mode="rw" Description="Choose a writable share for downloads and libraries." Type="Path" Display="always" Required="true" Mask="false" />
+  <Config Name="Config" Target="/config" Default="/mnt/user/appdata/tantalar/config" Mode="rw" Description="Keep this folder when updating." Type="Path" Display="advanced" Required="true" Mask="false" />
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/tantalar/data" Mode="rw" Description="Keep this folder when updating." Type="Path" Display="advanced" Required="true" Mask="false" />
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID" Type="Variable" Display="advanced" Required="true" Mask="false" />
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID" Type="Variable" Display="advanced" Required="true" Mask="false" />
+  <Config Name="UMASK" Target="UMASK" Default="002" Mode="" Description="File creation mask" Type="Variable" Display="advanced" Required="true" Mask="false" />
+  <Config Name="TANTALAR_DATA_DIR" Target="TANTALAR_DATA_DIR" Default="/sqlite" Mode="" Description="Database mount" Type="Variable" Display="advanced" Required="true" Mask="false" />
+  <Config Name="TANTALAR_REQUIRE_MOUNTS" Target="TANTALAR_REQUIRE_MOUNTS" Default="1" Mode="" Description="Check storage before startup" Type="Variable" Display="advanced" Required="true" Mask="false" />
+  <Config Name="TANTALAR_DOWNLOADS_DIR" Target="TANTALAR_DOWNLOADS_DIR" Default="/media/downloads" Mode="" Description="Download folder" Type="Variable" Display="advanced" Required="true" Mask="false" />
+</Container>

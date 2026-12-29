@@ -1,0 +1,5 @@
+<CommunityApplications>
+  <Profile>We develop Tantalar, an open-source media server, and maintain its Docker template for Unraid.</Profile>
+  <Icon>https://raw.githubusercontent.com/tantalarapp/tantalar/main/packaging/desktop/icons/icon.png</Icon>
+  <WebPage>https://tantalar.app</WebPage>
+</CommunityApplications>
