@@ -27,6 +27,8 @@ Free, open source and currently in alpha.</Overview>
   <License>MIT</License>
   <Screenshot>https://raw.githubusercontent.com/tantalarapp/tantalar/main/docs/images/home.webp</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/tantalarapp/tantalar/main/docs/images/downloads.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/tantalarapp/tantalar/main/docs/images/releases.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/tantalarapp/tantalar/main/docs/images/player.webp</Screenshot>
   <Config Name="Web interface" Target="8790" Default="8790" Mode="tcp" Description="Create your administrator account before you allow remote access." Type="Port" Display="always" Required="true" Mask="false" />
   <Config Name="Database" Target="/sqlite" Default="" Mode="rw" Description="Select an existing pool folder such as /mnt/cache/appdata/tantalar/db. Never use /mnt/user here." Type="Path" Display="always" Required="true" Mask="false" />
   <Config Name="Media and downloads" Target="/media" Default="/mnt/user/data" Mode="rw" Description="Choose a writable share for downloads and libraries." Type="Path" Display="always" Required="true" Mask="false" />
